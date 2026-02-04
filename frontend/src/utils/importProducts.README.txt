@@ -1,0 +1,8 @@
+// Usage: node src/utils/importProducts.js
+// Make sure to install axios: npm install axios
+// Make sure your backend is running and CORS is enabled.
+
+// To run:
+// 1. Open terminal in frontend directory
+// 2. Run: node src/utils/importProducts.js
+// 3. Products and categories will be imported to your backend database.

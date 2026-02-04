@@ -1,0 +1,6 @@
+// Add this to your backend/settings.py to allow frontend requests
+CORS_ALLOW_ALL_ORIGINS = True
+# Or for production, use:
+# CORS_ALLOWED_ORIGINS = [
+#     "http://localhost:5173",  # Vite default
+# ]

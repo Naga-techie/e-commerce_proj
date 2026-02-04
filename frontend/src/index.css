@@ -1,0 +1,4 @@
+/* Deprecated - moved to src/styles/global.css */
+/* Keep as a simple compatibility file for now. */
+:root{ --accent:#ff6b6b; --muted:#6b7280 }
+body{background:var(--bg)}
